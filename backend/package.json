@@ -22,7 +22,7 @@
     "@payloadcms/storage-vercel-blob": "^3.94.1",
     "@payloadcms/ui": "^3.94.1",
     "graphql": "^16.14.2",
-    "next": "16.4.6",
+    "next": "16.5.1",
     "nodemailer": "^10.6.1",
     "payload": "^3.94.1",
     "react": "19.3.1",
